@@ -1,0 +1,35 @@
+# Model weights and checkpoints
+*.bin
+*.pt
+*.pth
+*.gguf
+*.safetensors
+outputs/
+checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda/pip
+*.egg-info/
+.env
+
+# VS Code
+.vscode/
+
+# Unsloth cache
+unsloth_compiled_cache/
+
+# HuggingFace cache
+~/.cache/huggingface/
+
+# Logs
+*.log
+wandb/
